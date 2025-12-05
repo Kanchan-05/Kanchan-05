@@ -15,6 +15,6 @@ In my Ph.D, I worked on developing a hierarchical search method using the PyCBC 
 
 [Website](https://kanchan-05.github.io/kanchansoni.github.io/index.html)
 
-[CV]()
+[CV](https://github.com/Kanchan-05/Kanchan-05/blob/main/Kanchan_CV.pdf)
 
 ![Kanchan-05's Stats](https://github-readme-stats.vercel.app/api?username=Kanchan-05&theme=dark&show_icons=true&hide_border=true&count_private=true)
