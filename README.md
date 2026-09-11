@@ -1,6 +1,6 @@
 ## Hi 👋 I am Kanchan!
 
-I am a postdoctoral researcher at the [Center for Gravitational Wave Astronomy and Astrophysics at Syracuse University](https://gravitationalwaves.syracuse.edu/people/). 
+I am a postdoctoral researcher at the [gravitational wave group in IFAE, Barcelona.](https://www.ifae.es/groups/gw/#members). 
 
 My research focuses on developing efficient and scalable search algorithms to detect gravitational waves from compact binary mergers. I am particularly interested in techniques that improve sensitivity and reduce latency, making them suitable for next-generation observatories.
 
